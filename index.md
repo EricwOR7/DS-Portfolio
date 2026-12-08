@@ -23,3 +23,5 @@ Projects
 	--
 
 My primary career goal is to become a professor teaching mathematics at the university level. I want to be able to express my appreciation of the mathematics language in a way that I can both make money and help others. Earning my degree in mathematics is the most important step that is currently on the horizon for me, I am specializing in the educational option that is offered along with the undergrad. I expect to take on jobs in tutoring and hopefully become an assistant teacher for a math professor to gain some early experience. Learning a coding language is a very important step in advancing my career into data science if not mathematics. Coding language is also a very interesting topic for me, and it has a very general practicality in the world of numbers. After earning my Bachelor of Science, I am planning on attending graduate school and also earning a teaching license in order to convey my career in education. 
+
+Resume : "C:\Users\ewrig\Downloads\professional resume draft 1.pdf"
